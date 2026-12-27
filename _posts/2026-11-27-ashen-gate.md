@@ -10,6 +10,9 @@ image:
   alt: Arriving at the Sunken Court overlooking the Gatehouse viaduct in Ashen Gate
 ---
 
+> **Update, 27 December 2026:** the game now has eighteen chapters, a new look and a free build. [See before and now](/posts/ashen-gate-update/).
+{: .prompt-info }
+
 For the past week I’ve been building **Ashen Gate**, a native Linux dark-fantasy FPS in **Godot 4.7.2 (Forward+ Vulkan)**.
 
 The goal was simple to describe and tricky to pull off: take the movement speed and interconnected gothic hubs of 1990s dark-fantasy shooters, pair them with *Half-Life*-style first-person storytelling where the camera never cuts away, add real rigid-body physics puzzles and elemental combat, and render the whole thing through modern Vulkan lighting, volumetric fog, and sculpted 2.5D sprites.
